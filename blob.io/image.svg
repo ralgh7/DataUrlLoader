@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#f2fbff"/>
+  <path d="M0 40H320M0 80H320M0 120H320M0 160H320M40 0V200M80 0V200M120 0V200M160 0V200M200 0V200M240 0V200M280 0V200" stroke="#d5dde3" fill="none"/>
+  <circle cx="112" cy="104" r="62" fill="#33a1ff" stroke="#1f7fd1" stroke-width="6"/>
+  <circle cx="232" cy="66" r="30" fill="#ff6b57" stroke="#d9503f" stroke-width="5"/>
+  <polygon points="250,118 258,132 273,126 273,142 289,146 279,158 289,170 273,174 273,190 258,184 250,198 242,184 227,190 227,174 211,170 221,158 211,146 227,142 227,126 242,132" fill="#4cd94c" stroke="#35b335" stroke-width="4"/>
+  <g fill="#ffb020"><circle cx="40" cy="30" r="6"/><circle cx="186" cy="170" r="6"/></g>
+  <g fill="#b35cff"><circle cx="176" cy="34" r="6"/><circle cx="34" cy="172" r="6"/></g>
+  <text x="112" y="113" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#fff">blob.io</text>
+</svg>
